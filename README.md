@@ -1,5 +1,7 @@
 # 🚚 Simulador de Roteirização Logística
 
+> **Tema:** Logística · [🌐 Abrir página](https://logdev-hub.github.io/roteirizacao/) · [👤 Perfil de Leandro Pereira](https://github.com/logdev-hub)
+
 **Aplicação web educacional para comparar rotas de distribuição, calcular custos de transporte e explorar métodos de otimização combinatória.**
 
 O simulador recebe uma **matriz de distâncias** entre um Centro de Distribuição (CD) e seus clientes, calcula três estratégias de visita e apresenta as respectivas distâncias, despesas e economias. Foi desenvolvido com **HTML, CSS e JavaScript**, com interface responsiva baseada no **Bootstrap 5** e visual inspirado na paleta institucional do Senac SP.
